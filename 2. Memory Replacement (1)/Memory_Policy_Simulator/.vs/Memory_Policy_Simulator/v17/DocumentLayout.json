@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ajdjj\\Desktop\\\uC6B4\uC601\uCCB4\uC81C\\2. Memory Replacement (1)\\Memory_Policy_Simulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23FADFBC-2E9F-47C3-8215-89BA0264FDE7}|Memory_Policy_Simulator\\Memory_Policy_Simulator.csproj|c:\\users\\ajdjj\\desktop\\\uC6B4\uC601\uCCB4\uC81C\\2. memory replacement (1)\\memory_policy_simulator\\memory_policy_simulator\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{23FADFBC-2E9F-47C3-8215-89BA0264FDE7}|Memory_Policy_Simulator\\Memory_Policy_Simulator.csproj|solutionrelative:memory_policy_simulator\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Memory_Policy_Simulator||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23FADFBC-2E9F-47C3-8215-89BA0264FDE7}|Memory_Policy_Simulator\\Memory_Policy_Simulator.csproj|c:\\users\\ajdjj\\desktop\\\uC6B4\uC601\uCCB4\uC81C\\2. memory replacement (1)\\memory_policy_simulator\\memory_policy_simulator\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\ajdjj\\Desktop\\\uC6B4\uC601\uCCB4\uC81C\\2. Memory Replacement (1)\\Memory_Policy_Simulator\\Memory_Policy_Simulator\\App.config",
+              "RelativeDocumentMoniker": "Memory_Policy_Simulator\\App.config",
+              "ToolTip": "C:\\Users\\ajdjj\\Desktop\\\uC6B4\uC601\uCCB4\uC81C\\2. Memory Replacement (1)\\Memory_Policy_Simulator\\Memory_Policy_Simulator\\App.config",
+              "RelativeToolTip": "Memory_Policy_Simulator\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-09T15:36:20.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Memory_Policy_Simulator",
+              "DocumentMoniker": "C:\\Users\\ajdjj\\Desktop\\\uC6B4\uC601\uCCB4\uC81C\\2. Memory Replacement (1)\\Memory_Policy_Simulator\\Memory_Policy_Simulator\\Memory_Policy_Simulator.csproj",
+              "RelativeDocumentMoniker": "Memory_Policy_Simulator\\Memory_Policy_Simulator.csproj",
+              "ToolTip": "C:\\Users\\ajdjj\\Desktop\\\uC6B4\uC601\uCCB4\uC81C\\2. Memory Replacement (1)\\Memory_Policy_Simulator\\Memory_Policy_Simulator\\Memory_Policy_Simulator.csproj",
+              "RelativeToolTip": "Memory_Policy_Simulator\\Memory_Policy_Simulator.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-09T15:36:08.554Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
